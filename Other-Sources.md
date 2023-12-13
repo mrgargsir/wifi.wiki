@@ -13,7 +13,7 @@ This page lists all the Linux distributions and repositories in which `airgeddon
 | ![Wifislax](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/wifislax_linux.png) | [Wifislax 4.12, 64-1.0 or later] |
 
 ***
-### Arch Linux [![](https://img.shields.io/aur/version/airgeddon-git.svg?style=flat-square&colorA=3F3F3F&colorB=1793D1)](https://aur.archlinux.org/packages/airgeddon-git)
+### Arch Linux [![](https://img.shields.io/aur/version/airgeddon-git.svg?style=flat-square&colorA=3F3F3F&colorB=1793D1)](https://aur.archlinux.org/packages/airgeddon)
 
 `~$ yaourt -S airgeddon-git` without root permissions.
 
@@ -53,7 +53,7 @@ Pre installed. Just select it from the menu or execute `airgeddon` command from 
 [Wifislax 4.12, 64-1.0 or later]: https://www.wifislax.com
 [BlackArch 2017.01.28 or later]: https://blackarch.org
 [ArchStrike Repository]: https://archstrike.org/packages/airgeddon-git
-[Arch AUR Repository]: https://aur.archlinux.org/packages/airgeddon-git/
+[Arch AUR Repository]: https://aur.archlinux.org/packages/airgeddon/
 [Parrot Security 3.7 or later]: https://www.parrotsec.org
 [Node Package Manager]: https://www.npmjs.com/package/get-airgeddon
 [Pentoo Repository]: https://www.pentoo.ch
