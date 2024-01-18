@@ -46,7 +46,7 @@ Parameters explanation:
  - `-v /path/to/another/dir/on/your/host:/opt/airgeddon/plugins` &#8594; It maps another directory from host to the container. Useful if you want to run a plugin inside the container.
  - `-e DISPLAY="${DISPLAY}` &#8594; It overwrites the needed var to connect to local graphics system.
  - `-e XDG_SESSION_TYPE="${XDG_SESSION_TYPE}"` &#8594; It overwrites the needed var to connect to local graphics system.
- - `-e AIRGEDDON_WINDOWS_HANDLING=tmux` &#8594; It sets the airgeddon option to use tmux instead of using any graphics system. This parameter should be used only if you are running airgeddon on a headless Linux system.
+ - `-e AIRGEDDON_WINDOWS_HANDLING=tmux` &#8594; It sets the airgeddon option to use tmux instead of using any graphics system. This parameter should be used only if you are running airgeddon on a headless Linux system unless you know what you are doing.
  - `v1s1t0r1sh3r3/airgeddon` &#8594; Is the name and tag of the image. `v1s1t0r1sh3r3/airgeddon` is the stable version built from _master_ branch and is the same as `v1s1t0r1sh3r3/airgeddon:latest`. Alternatively you can use `v1s1t0r1sh3r3/airgeddon:beta` for development version built from _dev_ branch.
 
 ### Linux Tips
