@@ -1,6 +1,6 @@
 From `airgeddon>=9.0` a new options system is available. It is based on bash fallback substitution environment vars. Options can be set in three different ways:
 
-#### 1. From the options hidden file called as `.airgeddonrc` usually located in the same dir as the main script. For some distros like Pentoo located at `/etc/airgeddonrc`.
+#### 1. From the options hidden file called as `.airgeddonrc` usually located in the same dir as the main script. For some distros like Pentoo located at `/etc/airgeddonrc`. On other Linux distributions like Kali or Parrot Security Linux, if you installed airgeddon from the repositories maybe you could find it at `/usr/share/airgeddon`.
 
 Any variable available on this file can be changed to alter the behavior of the script. Changes on this file will take effect on next launch.
 
