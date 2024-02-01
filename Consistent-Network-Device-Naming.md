@@ -10,7 +10,7 @@ To do that you must modify the grub configuration. You should modify your `/etc/
 
 __I don't have that  `/etc/default/grub` file, now what?__
 
-On some Linux, the path could be different like in modern Parrot Linux where you can locate the right file to modify here: `/etc/default/grub.d/parrot.cfg`.
+On some Linux, the path could be different like in modern Parrot Linux where you can locate the right file to modify here: `/etc/default/grub.d/parrot.cfg` or `/etc/default/grub.d/grub.cfg`.
 
 On other Linux like installed on Raspberries, the file `/etc/default/grub` is not existing. In this case you can edit the file `/boot/cmdline.txt` to add there the needed `net.ifnames=0 biosdevname=0` options.
 
