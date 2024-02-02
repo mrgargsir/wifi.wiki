@@ -12,7 +12,7 @@ It can run on any architecture (armel, armhf, arm64, i386 and amd64) and on any 
 
 ***
 
-#### Tested on these compatible Linux distributions
+#### Tested on these compatible Linux distributions (ordered alphabetically)
 - Arch 4.6.2-1 or higher
 - Backbox 4.5.1 or higher
 - BlackArch 2016.01.10 or higher
