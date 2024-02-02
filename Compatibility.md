@@ -4,11 +4,11 @@
 
 <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/alien_tux.png" align="left" hspace="10" vspace="6" title="airgeddon Linux"/>
 
-**tux** and **v1s1t0r** used to play together since they were little, so they teamed up and created the tool called `airgeddon`
+**tux** and **v1s1t0r** used to play together since they were little, so they teamed up and created the tool called `airgeddon`.
 
 It is developed on Linux and designed for Linux :alien::green_heart::penguin:
 
-It can run on any Linux distribution that passes the tools validations. Some of them have already been tested and listed here.
+It can run on any architecture (armel, armhf, arm64, i386 and amd64) and on any Linux distribution that passes the tools validations. Some of them have already been tested and listed here.
 
 ***
 
