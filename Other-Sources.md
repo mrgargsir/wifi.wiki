@@ -47,7 +47,7 @@ Pre installed. Just select it from the menu or execute `airgeddon` command from 
 
 ### Wifislax
 
-Pre installed. Just select it from the menu or execute `airgeddon` command from anywhere.
+Pre installed. Just select it from the menu or execute `airgeddon` command as root from anywhere.
 
 <!-- Links -->
 [Wifislax 4.12, 64-1.0 or later]: https://www.wifislax.com
