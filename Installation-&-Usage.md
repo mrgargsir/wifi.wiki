@@ -54,14 +54,3 @@ airgeddon should be launched with **bash** `~# bash /path/to/airgeddon.sh` and n
 
 If you launch the script using another shell, there will be *Syntax errors* and faulty results.
 Even with no initial errors, they will appear later. Always launch using **bash**!
-
-### Binary installation
-
-This section lists the binaries that are available for you to download and install airgeddon.
-
-- Arch Linux
-  1. Download the [latest tarball for Arch Linux]
-  2. Install it using `~# pacman -U airgeddon-git-x.x-y-any.pkg.tar.xz`
-
-[latest tarball for Arch Linux]: https://github.com/v1s1t0r1sh3r3/airgeddon/tree/master/binaries/arch
-[Other Sources wiki section]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Other%20Sources
