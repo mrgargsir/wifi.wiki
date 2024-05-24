@@ -32,6 +32,7 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
  - Intel AX201 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_
  - Realtek RTL8187 <- _present in Alfa AWUS036H / Alfa AWUS036EW (2.4Ghz - USB)_
  - Realtek RTL8188FTV <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
+ - Realtek RTL8188FV <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
  - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_
  - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_
 
