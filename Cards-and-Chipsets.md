@@ -36,6 +36,12 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
  - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_
  - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_
 
+Some drivers repositories for these greylisted cards are (_use at your own risk, we still recommend to get a card from the whitelist instead_):
+
+* https://github.com/lwfinger/rtl8xxxu
+* https://github.com/aircrack-ng/rtl8188eus
+* https://github.com/kimocoder/realtek_rtwifi
+
 ## Blacklist
 
 __Ordered alphabetically, chipsets with known problems or non-VIF capable chipsets/cards (Blacklist, not recommended at all)__:
