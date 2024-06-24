@@ -15,7 +15,7 @@ This page lists all the Linux distributions and repositories in which `airgeddon
 ***
 ### Arch Linux [![](https://img.shields.io/aur/version/airgeddon-git.svg?style=flat-square&colorA=3F3F3F&colorB=1793D1)](https://aur.archlinux.org/packages/airgeddon)
 
-`~$ yaourt -S airgeddon-git` without root permissions.
+`~$ yaourt -S airgeddon` without root permissions.
 
 ### Backbox
 
