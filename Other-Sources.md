@@ -53,4 +53,3 @@ Pre installed. Just select it from the menu or execute `airgeddon` command as ro
 [Node Package Manager]: https://www.npmjs.com/package/get-airgeddon
 [Pentoo Repository]: https://www.pentoo.ch
 [Kali 2021.1 or later]: https://www.kali.org/
-[Backbox Repository]: https://www.backbox.org/
