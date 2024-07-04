@@ -21,7 +21,7 @@
 - [darthvader-htb] for Arabic translations and helping me on other hacking stuff
 - [AkumaBiNoTori] for Arabic translations
 - [cjb900] for his hard work helping the community on issues/Discord/wiki and his infinite patience
-- [BoBeR182] for helping on maintenance of airgeddon's Arch AUR package and other AUR dependencies packages
+- [BoBeR182] and [Narrat] for helping on maintenance of airgeddon's Arch AUR package and other AUR dependencies packages
 - [masi] for help received on development
 - [Z cb] for Chinese translations
 - [OscarAkaElvis] for allowing me to own his body when I visit the earth
@@ -105,3 +105,4 @@
 [noraj]: https://github.com/noraj
 [danterolle]: https://github.com/danterolle
 [Z cb]: https://github.com/zcbxxx1
+[Narrat]: https://github.com/Narrat
