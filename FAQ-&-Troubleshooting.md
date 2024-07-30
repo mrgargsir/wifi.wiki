@@ -136,6 +136,6 @@ When launching an Evil Twin attack different from the captive portal, it is nece
 
 A simple solution is to obtain Internet access through an Ethernet interface. Network Manager does not affect these types of interfaces, ensuring there will be no issues.
 
-Another solution is to configure airgeddon with the option `AIRGEDDON_FORCE_NETWORK_MANAGER_KILLING` set to "false". This will prevent Network Manager from disrupting our internet connection. It can be set from the "Options & language menu", or in the hidden `.airgeddonrc` file. More info about it [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Options).
+Another solution is to configure airgeddon with the option `AIRGEDDON_FORCE_NETWORK_MANAGER_KILLING` set to "false". This will prevent Network Manager from disrupting the Internet connection. It can be set from the "Options & language menu", or in the hidden `.airgeddonrc` file. More info about it [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Options).
 
 If there is an Operating System configuration where Network Manager needs to remain operational but airgeddon must disable it without affecting the interface providing the Internet access, you can run the command `nmcli device set <interface> managed no`. This will stop Network Manager from managing the specified interface, preventing issues when launching the attack with airgeddon.
