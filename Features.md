@@ -27,7 +27,7 @@
   - Offline PIN generation and the possibility to search PIN results on database for a target
   - Parameterizable timeouts for all attacks
 - Enterprise networks attacks - WPA/WPA2/WPA3
-  - Fake AP using "smooth" and "noisy" modes capturing enterprise hashes and plain passwords
+  - Fake AP using "smooth" and "noisy" modes capturing enterprise hashes and plaintext passwords
   - Custom certificates creation
 - WEP All-in-One attack (combining different techniques: Chop-Chop, Caffe Latte, ARP Replay, Hirte, Fragmentation, Fake association, etc.)
 - Adaptation of WPA2 attacks to work with WPA2/WPA3 networks working in "Mixed Mode"
