@@ -15,6 +15,7 @@
   - Captive portal with "DNS blackhole" to capture wifi passwords (Hostapd + DHCP + DoS + Dnsspoff + Lighttpd)
   - Optional MAC spoofing for all Evil Twin attacks
   - Optional advanced captive portal including vendor logos
+  - Controls to check if the clients are active on the fake network or if they accessed the captive portal
 - WPS features
   - WPS scanning (wash). Self parameterization to avoid *"bad fcs"* problem
   - Custom PIN association (bully and reaver)
