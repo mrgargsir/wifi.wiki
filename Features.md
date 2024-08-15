@@ -2,7 +2,7 @@
 <!-- Each sub list needs 2 additional preceding spaces -->
 - Interface mode switcher (Monitor-Managed) keeping selection even on interface name changing
 - DoS over wireless networks using different methods (mdk3, mdk4, aireplay-ng). "DoS Pursuit mode" available to avoid AP channel hopping (available also on DoS performed on Evil Twin attacks)
-- Full support for 2.4Ghz and 5Ghz bands
+- Full support for 2.4Ghz and 5Ghz bands. 6Ghz support under development
 - Assisted WPA/WPA2 personal networks Handshake file and PMKID capturing
 - Cleaning and optimizing Handshake captured files
 - Offline password decrypting on WPA/WPA2 captured files for personal networks (Handshakes and PMKIDs) using dictionary, bruteforce and rule based attacks with aircrack, crunch and hashcat tools. Enterprise networks captured password decrypting based on john the ripper, crunch, asleap and hashcat tools. GPU support available for hashcat.
