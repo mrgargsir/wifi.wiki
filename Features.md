@@ -42,7 +42,7 @@
 - [Docker] image for easy and quick container deployment. Use already built image on [Docker Hub] or build your own
 - Http proxy auto detection for updates
 - Wayland graphic system supported (not only X window system)
-- Systems using xRDP or headless systems using remote X window server also supported
+- Systems using xRDP or headless systems using a remote X window server also supported
 - Tmux support for headless (systems without X window) environments
 - Multiple configurable options based on fallback substitution variables options system which allow to configure many enhancements like enable/disable: colors, 5Ghz band, auto updates, hint printing, etc.
 - Full compatibility with iptables and nftables with autodetection and possibility to force iptables by setting an option
