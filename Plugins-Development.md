@@ -170,7 +170,7 @@ function example1_posthook_initialize_colors() {
 }
 ```
 
-The explanation of the plugin is simple. The plugin is enabled and it will work for any Linux version on version 10 or higher. Then after color initialization (posthook on `initialize_colors` function), a new color (grey) for the yellow_color var is defined. So the result is that everything usually printed in yellow now it's printed in grey.
+The explanation of the plugin is simple. The plugin is enabled and it will work for any Linux version on version 10 or higher. Then after color initialization (posthook on `initialize_colors` function), a new color (grey) for the `${yellow_color}` var is defined. So the result is that everything usually printed in yellow now it's printed in grey. Simple!
 ___
 
 #### 4. Troubleshooting
