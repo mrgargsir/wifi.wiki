@@ -143,11 +143,41 @@ If the function you are posthooking has a returning code, that value is availabl
 
 ___
 
-#### 3. Troubleshooting
+#### 3. Plugin examples
+
+Here you can find a very basic example plugin just to understand how this works.
+
+##### 3.1 Example 1. Basic colour changer plugin
+
+The purpose of this plugin is just to replace one of the colors shown in `airgeddon` by another different color (yellow replaced by grey).
+
+Let's create a file called `example1.sh`. Then copy or move it into the plugins directory. This is the content of the plugin:
+
+```
+#!/usr/bin/env bash
+plugin_name="Example 1"
+plugin_description="Replace yellow color by grey"
+plugin_author="YourNick"
+
+plugin_enabled=1
+plugin_minimum_ag_affected_version="10.0"
+plugin_maximum_ag_affected_version=""
+plugin_distros_supported=("*")
+
+function example1_posthook_initialize_colors() {
+
+	yellow_color="\033[1;37m"
+}
+```
+
+The explanation of the plugin is simple. The plugin is enabled and it will work for any Linux version on version 10 or higher. Then after color initialization (posthook on `initialize_colors` function), a new color (grey) for the yellow_color var is defined. So the result is that everything usually printed in yellow now it's printed in grey.
+___
+
+#### 4. Troubleshooting
 
 Here you can find some tips about how to get help on development.
 
-##### 3.1 Security Mechanisms and Validations
+##### 4.1 Security Mechanisms and Validations
 
 `airgeddon` has some mechanisms to avoid errors during plugins development. It can detect if you try to "hook" a non existing function and an error will be shown.
 
