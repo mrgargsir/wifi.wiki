@@ -147,7 +147,7 @@ ___
 
 Here you can find a very basic example plugin just to understand how this works.
 
-##### 3.1 Example 1. Basic colour changer plugin
+##### 3.1 Example 1. Basic color changer plugin
 
 The purpose of this plugin is just to replace one of the colors shown in `airgeddon` by another different color (yellow replaced by grey).
 
