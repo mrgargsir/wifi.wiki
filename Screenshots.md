@@ -20,7 +20,7 @@ Here there are some `airgeddon` screenshots. Click on them to see full sized ima
 
 [![Screenshot4]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/wiki/airgeddon_scrs4.png)
 
-**Evil Twin captive portal (Hostapd + DHCP + DoS + Dnsmasq + Lighttpd)**
+**Evil Twin captive portal attack (Hostapd + DHCP + DoS + Dnsmasq + Lighttpd)**
 
 [![Screenshot12]](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/wiki/airgeddon_scrs12.png)
 
