@@ -5,7 +5,7 @@ This script is licensed under **GPLv3+**.
 
 `airgeddon` should be used for authorized penetration testing and/or nonprofit educational purposes only.
 **Any misuse of this software will not be the responsibility of the author or of any other collaborator**.
-This project is created to help cybersecurity professionals to save time during wireless assessments. Use it ONLY at your own networks and/or with the network owner's permission.
+This project is created to help cybersecurity professionals to save time during wireless assessments. Use it ONLY at your own networks or with the network owner's permission.
 
 
 
