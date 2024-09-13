@@ -56,7 +56,7 @@ If your DoS is not effective only during Evil Twin attacks and using one wifi ad
 
 If your wifi chipset supports VIF and it is still not working for you and is not a blacklisted chipset, maybe it is buggy and you need to unplug the card and then plug it in again, or maybe you just need to reboot your whole computer. Seems obvious but sometimes, if your card is frozen for some reason, it works.
 
-If your problem happens only over 5Ghz networks, then you need to read another point of this section [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#).
+If your problem occurs only on 5Ghz networks, please refer to another point in this section [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ-&-Troubleshooting#im-having-problems-deauthing-dos-or-creating-an-ap-on-5ghz).
 
 ____
 
