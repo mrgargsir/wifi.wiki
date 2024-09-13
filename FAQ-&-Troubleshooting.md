@@ -42,6 +42,8 @@ Your wifi chipset probably is not compatible or you have one of the "blacklisted
 
 If your card is supporting VIF and AP mode and it is still not working for you, maybe it has become buggy and you need to unplug the card and then plug it in again, or maybe you just need to reboot your whole computer. Seems obvious, but sometimes, if your card becomes frozen for some reason, it works.
 
+If your problem occurs only on 5Ghz networks, please refer to another point in this section [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ-&-Troubleshooting#im-having-problems-deauthing-dos-or-creating-an-ap-on-5ghz).
+
 ____
 
 #### DoS (Deauth) is not working. What can I do?
