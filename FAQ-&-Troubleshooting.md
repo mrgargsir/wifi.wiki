@@ -56,7 +56,7 @@ If your DoS is not effective only during Evil Twin attacks and using one wifi ad
 
 If your wifi chipset supports VIF and it is still not working for you and is not a blacklisted chipset, maybe it is buggy and you need to unplug the card and then plug it in again, or maybe you just need to reboot your whole computer. Seems obvious but sometimes, if your card is frozen for some reason, it works.
 
-If your problem happens only over 5Ghz networks, maybe it's because your reg domain is not properly set. From `airgeddon>=11.11` there is an integrated check for this before launching any Evil Twin attack. Use the command `iw reg get` to check what is configured, and `iw reg set XX` to set it where XX is your country code. Example: for Spain, the command should be `iw reg set ES`. After setting it, check again using `iw reg get` and if is set correctly, then try again to deauth on your 5Ghz target network. Bear in mind that even with the country code set, the 5Ghz band has several channels that may not be available for operation due to country restrictions (DFS channels). If the target network uses one of these channels, the attack may not be successful.
+If your problem happens only over 5Ghz networks, then you need to read another point of this section [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#).
 
 ____
 
@@ -137,3 +137,13 @@ When launching an Evil Twin attack that differs from the captive portal, access 
 A simple solution is to obtain Internet access through an Ethernet interface. Network Manager does not affect Internet access on these types of interfaces, ensuring there will be no issues.
 
 Another solution is to configure `airgeddon` with the option `AIRGEDDON_FORCE_NETWORK_MANAGER_KILLING` set to "false". This will prevent Network Manager from disrupting the Internet connection. It can be set from the "Options & language menu", or in the hidden `.airgeddonrc` file. More info about how to do it [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Options). In addition, some tweaking will still be needed because, after setting this option, Network Manager is now affecting the interface that is creating the fake AP during the attack. Therefore, besides changing the option mentioned above, it is necessary to run the command `nmcli device set <interface> managed no` on the fake AP wireless interface used during the Evil Twin attack. This will stop Network Manager from managing the specified interface, preventing issues when launching the attack and keeping the AP active. As a result, the Evil Twin attack can be carried out flawlessly using a wireless interface providing Internet access.
+
+____
+
+#### I'm having problems deauthing (DoS) or creating an AP on 5Ghz
+
+If your issue occurs only on 5Ghz networks, it's likely that your regulatory domain is not properly set. From `airgeddon>=11.11`, an integrated check ensures this before launching any Evil Twin attack. Use the command `iw reg get` to check the current configuration, and `iw reg set XX` (where XX is your country code) to set it. For example, for Spain, the command would be `iw reg set ES`. After setting it, verify with `iw reg get`, and if it's correct, try deauthing on your 5GHz target again.
+
+A common symptom of misconfiguration is when DoS attacks on 5GHz channels fail entirely, or the fake AP created in hostapd shows errors or warnings about DFS or radar channels. After setting the country code correctly, try the attack again. However, success is not guaranteed, as explained in the next section.
+
+Bear in mind that even with the country code set, certain 5Ghz channels may be unavailable due to country-specific restrictions, such as DFS (Dynamic Frequency Selection) channels. If the target network operates on one of these restricted channels, the attack may not succeed. Attempting to bypass this by setting a country code that doesn't match your actual location might be illegal. To avoid legal issues, check the list of available channels and frequencies in your country. The `airgeddon` team always encourages you to respect the law.
