@@ -46,6 +46,7 @@
 - [Kali] team for adding airgeddon to their repositories and specially to [g0tmi1k] and [sbrun]
 - The [Hack&Beers] and [H-c0n] managers for letting me promote `airgeddon` on their events
 - The staff of the [Ermine] tool for their contribution donating free use of their awesome statifier tool used in the [WPA3 online attack plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) to make executable portable
+- Fr4nk Solo for sharing information in spanish about airgeddon on his [YouTube channel]
 
 <!-- URLs -->
 [Wifislax]: https://www.wifislax.com
@@ -64,6 +65,7 @@
 [Pentoo]: https://www.pentoo.ch
 [Kali]:https://www.kali.org/
 [Ermine]: https://www.magicermine.com/
+[YouTube channel]: https://www.youtube.com/@Fr4nkSolo
 
 <!-- Github URLs -->
 [Kcdtv]: https://github.com/kcdtv
