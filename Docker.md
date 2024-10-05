@@ -7,8 +7,8 @@ To run a container based on a Docker image to execute `airgeddon`, bear in mind 
 Depending on the Operating System of your host, check the corresponding section to see the recommended docker run command. The image is going to be automatically downloaded from [airgeddon's Dockerhub] and then a Docker container will be be run launching automatically `airgeddon` script inside it:
 
  - [Linux] <- fully working
- - [Mac OSX] <- alpha phase, not working yet (investigations abandoned due lack of help)
- - [Windows] <- alpha phase, not working yet (investigations abandoned due lack of help)
+ - [Mac OSX] <- alpha phase, not working yet (investigations abandoned due to the lack of help)
+ - [Windows] <- alpha phase, not working yet (investigations abandoned due to the lack of help)
 
 The default language for docker image is English. Once inside, it can be changed as normal using menu option for that.
 
