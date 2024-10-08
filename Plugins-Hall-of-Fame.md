@@ -16,6 +16,7 @@ Did you develop a nice plugin? Do you want to be here? Contact us on [IRC], on [
  - _Author/s_: [v1s1t0r]
  - _Link_: N/A (developed by `airgeddon` staff and directly included in airgeddon)
  - _Staff comments_: Very useful to save some time installing dependencies
+ - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
 <img src="https://avatars1.githubusercontent.com/u/5803348?s=460&u=d8ebe54df1b836b7892d14436ad89e48759ace51&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
@@ -24,6 +25,7 @@ ____
  - _Author/s_: [OscarAkaElvis]
  - _Link_: [Multiple plugins](https://github.com/OscarAkaElvis/airgeddon-plugins)
  - _Staff comments_: A plugin to attack WPA3 networks, a plugin to accept all chars as part of the password for Evil Twin Captive Portal attack, and a plugin to fix some problematic Realtek chipsets like RTL8812AU and others.
+ - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
 <img src="https://avatars0.githubusercontent.com/u/45725677?s=460&u=58e6515ddd2e224da7d5614ff2f3db2dd316214f&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
@@ -32,6 +34,7 @@ ____
  - _Author/s_: [KeyofBlueS]
  - _Link_: [Multiple plugins](https://github.com/KeyofBlueS/airgeddon-plugins)
  - _Staff comments_: Useful plugins to perform different actions (custom captive portal, ui-boost, etc)
+ - _Update status_: ❌ Not updated since some versions ago. To use this plugins on the latest (11.x) airgeddon versions probably will cause some disruptions of the new features. It is not recommended to use them while this situation regarding the lack of updates remains the same.
 ____
 <img src="https://avatars.githubusercontent.com/u/46419195?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
