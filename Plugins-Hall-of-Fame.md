@@ -34,7 +34,7 @@ ____
  - _Author/s_: [KeyofBlueS]
  - _Link_: [Multiple plugins](https://github.com/KeyofBlueS/airgeddon-plugins)
  - _Staff comments_: Useful plugins to perform different actions (custom captive portal, ui-boost, etc)
- - _Update status_: ❌ Not updated since some versions ago. To use this plugins on the latest (11.x) airgeddon versions probably will cause some disruptions of the new features. It is not recommended to use them while this situation regarding the lack of updates remains the same.
+ - _Update status_: ❌ They have not been updated for several versions. They were designed for the 10.x versions, but if used with the 11.x versions of Airgeddon, they may cause disruption in some functionalities. Therefore, their use is not recommended until the author updates the plugins.
 ____
 <img src="https://avatars.githubusercontent.com/u/46419195?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
