@@ -29,7 +29,9 @@
 - Enterprise networks attacks - WPA/WPA2/WPA3
   - Fake AP using "smooth" and "noisy" modes capturing enterprise hashes and plaintext passwords
   - Custom certificates creation
-- WEP All-in-One attack (combining different techniques: Chop-Chop, Caffe Latte, ARP Replay, Hirte, Fragmentation, Fake association, etc.)
+- WEP attacks:
+  - All-in-One attack (combining different techniques: Chop-Chop, Caffe Latte, ARP Replay, Hirte, Fragmentation, Fake association, etc.)
+  - Besside-ng attack
 - Adaptation of WPA2 attacks to work with WPA2/WPA3 networks working in "Mixed Mode"
 - Compatibility with many Linux distributions (see [Requirements] section)
 - Easy targeting and selection in every section
