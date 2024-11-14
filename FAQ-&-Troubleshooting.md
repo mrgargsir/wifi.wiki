@@ -154,8 +154,8 @@ ____
 
 #### Why is my integrated WiFi card detected as an Ethernet interface in a virtual machine?
 
-This is a common limitation of virtual machines (VMs) and is not specific to `airgeddon`. Most virtualization platforms, such as VirtualBox and VMware, do not support direct passthrough of integrated WiFi adapters. Instead, they emulate network interfaces as Ethernet connections, which means the VM cannot access the wireless capabilities of the card.
+This is a common limitation of virtual machines (VMs) and is not specific to `airgeddon`. Most virtualization platforms, such as VirtualBox and VMware, do not support direct passthrough of integrated wifi adapters. Instead, they emulate network interfaces as Ethernet connections, which means the VM cannot access the wireless capabilities of the card.
 
-To overcome this limitation, it is recommended to use a compatible external USB WiFi adapter that supports monitor mode, packet injection and [VIF](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif). USB WiFi adapters can be passed through directly to the VM, allowing `airgeddon` to interact with the wireless interface as needed. Be sure to configure USB passthrough in your virtualization software and check that your system recognizes the adapter correctly setting the appropriate USB speed in the VM configuration.
+To overcome this limitation, it is recommended to use a compatible external USB wifi adapter that supports monitor mode, packet injection and [VIF](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif). USB wifi adapters can be passed through directly to the VM, allowing `airgeddon` to interact with the wireless interface as needed. Be sure to configure USB passthrough in your virtualization software and check that your system recognizes the adapter correctly setting the appropriate USB speed in the VM configuration.
 
 Check the list of fully working VIF capable chipsets/cards [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
