@@ -149,3 +149,13 @@ If your issue occurs only on 5Ghz networks, it's likely that your regulatory dom
 A common symptom of misconfiguration is when DoS attacks on 5Ghz channels fail entirely, or the fake AP created in hostapd shows errors or warnings about DFS or radar channels. After setting the country code correctly, try the attack again. However, success is not guaranteed, as explained below.
 
 Bear in mind that even with the country code set, certain 5Ghz channels may be unavailable due to country-specific restrictions, such as DFS (Dynamic Frequency Selection) channels. If the target network operates on one of these restricted channels, the attack may not succeed. Attempting to bypass this by setting a country code that doesn't match your actual location might be illegal. To avoid legal issues, check the list of available channels and frequencies in your country. The `airgeddon` team always encourages you to respect the law.
+
+____
+
+#### Why is my integrated WiFi card detected as an Ethernet interface in a virtual machine?
+
+This is a common limitation of virtual machines (VMs) and is not specific to `airgeddon`. Most virtualization platforms, such as VirtualBox and VMware, do not support direct passthrough of integrated WiFi adapters. Instead, they emulate network interfaces as Ethernet connections, which means the VM cannot access the wireless capabilities of the card.
+
+To overcome this limitation, it is recommended to use a compatible external USB WiFi adapter that supports monitor mode, packet injection and [VIF](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif). USB WiFi adapters can be passed through directly to the VM, allowing `airgeddon` to interact with the wireless interface as needed. Be sure to configure USB passthrough in your virtualization software and check that your system recognizes the adapter correctly setting the appropriate USB speed in the VM configuration.
+
+Check the list of fully working VIF capable chipsets/cards [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
