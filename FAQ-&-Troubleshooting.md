@@ -158,4 +158,4 @@ This is a common limitation of virtual machines (VMs) and is not specific to `ai
 
 To overcome this limitation, it is recommended to use a compatible external USB wifi adapter that supports monitor mode, packet injection and [VIF](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif). USB wifi adapters can be passed through directly to the VM, allowing `airgeddon` to interact with the wireless interface as needed. Be sure to configure USB passthrough in your virtualization software and check that your system recognizes the adapter correctly setting the appropriate USB speed in the VM configuration.
 
-Check the list of fully working VIF capable chipsets/cards [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
+Check the list of fully working VIF (Virtual Interface Functionality) capable chipsets/cards [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
