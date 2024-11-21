@@ -43,7 +43,7 @@ ____
  - _Author/s_: [xpz3]
  - _Link_: [Multiple plugins](https://github.com/xpz3/airgeddonplugins)
  - _Staff comments_: Useful plugins to perform different actions (multiple interface on evil-twin attack, avoid use of airmon, etc)
-- _Update status_: ⚠️ Under revision at this moment
+- _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
 
 [v1s1t0r]: https://github.com/v1s1t0r1sh3r3
