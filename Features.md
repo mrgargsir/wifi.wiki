@@ -50,6 +50,9 @@
 - Full compatibility with iptables and nftables with autodetection and possibility to force iptables by setting an option
 - Available plugins system to let the community create their own content in an easy and flexible way using the created function hooking system. More info at [Plugins System] section
 - Multi-instance capability. Multiple `airgeddon` instances can be launched simultaneously, allowing them to operate independently in parallel launching different attacks at the same time
+- Decloak of hidden ESSID networks
+  - Decloak using deauthentication attacks
+  - Decloak using dictionary-based methods
 
 <!-- Anchors -->
 [Requirements]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Requirements
