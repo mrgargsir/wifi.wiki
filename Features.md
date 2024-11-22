@@ -6,6 +6,9 @@
 - Assisted WPA/WPA2 personal networks Handshake file and PMKID capturing
 - Cleaning and optimizing Handshake captured files
 - Offline password decrypting on WPA/WPA2 captured files for personal networks (Handshakes and PMKIDs) using dictionary, bruteforce and rule based attacks with aircrack, crunch and hashcat tools. Enterprise networks captured password decrypting based on john the ripper, crunch, asleap and hashcat tools. GPU support available for hashcat.
+- Decloak of hidden ESSID networks
+  - Decloak using deauthentication attacks
+  - Decloak using dictionary-based methods
 - WPA3 online dictionary attack ([plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) based) 
 - Evil Twin attacks (Rogue AP) - WPA/WPA2/WPA3
   - Only Rogue/Fake AP mode to sniff using external sniffer (Hostapd + DHCP + DoS)
@@ -50,9 +53,6 @@
 - Full compatibility with iptables and nftables with autodetection and possibility to force iptables by setting an option
 - Available plugins system to let the community create their own content in an easy and flexible way using the created function hooking system. More info at [Plugins System] section
 - Multi-instance capability. Multiple `airgeddon` instances can be launched simultaneously, allowing them to operate independently in parallel launching different attacks at the same time
-- Decloak of hidden ESSID networks
-  - Decloak using deauthentication attacks
-  - Decloak using dictionary-based methods
 
 <!-- Anchors -->
 [Requirements]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Requirements
