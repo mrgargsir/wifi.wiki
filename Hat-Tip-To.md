@@ -47,8 +47,11 @@
 - The [Hack&Beers] and [H-c0n] managers for letting me promote `airgeddon` on their events
 - The staff of the [Ermine] tool for their contribution donating free use of their awesome statifier tool used in the [WPA3 online attack plugin](https://github.com/OscarAkaElvis/airgeddon-plugins) to make executable portable
 - Fr4nk Solo for sharing information in spanish about airgeddon on his [YouTube channel]
+- [r4ulcl] for his awesome [WifiChallenge Lab] and the `airgeddon` integration in [CWP] certification
 
 <!-- URLs -->
+[CWP]: https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp?ref=c02137
+[WifiChallenge Lab]: https://github.com/r4ulcl/WiFiChallengeLab-docker
 [Wifislax]: https://www.wifislax.com
 [BlackArch]: https://blackarch.org
 [ArchStrike]: https://archstrike.org/wiki
@@ -106,5 +109,6 @@
 [masi]: https://github.com/masipro
 [noraj]: https://github.com/noraj
 [danterolle]: https://github.com/danterolle
-[Z cb]: https://github.com/zcbxxx1
+[Zcb]: https://github.com/zcbxxx1
 [Narrat]: https://github.com/Narrat
+[r4ulcl]: https://github.com/r4ulcl
