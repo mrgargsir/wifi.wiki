@@ -1,6 +1,6 @@
 :speech_balloon: You can contact project's staff by:
 
-- Chatting on our **#airgeddon** channel at Discord server. Join clicking on the public invitation link or scanning the QR code: https://discord.gg/sQ9dgt9
+- Chatting on our `#airgeddon` channel at Discord server. Join clicking on the public invitation link or scanning the QR code: https://discord.gg/sQ9dgt9
 
 <a href="https://discord.gg/sQ9dgt9" target="_blank"><img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/discord_qr.png" title="Discord QR"/></a>
 
