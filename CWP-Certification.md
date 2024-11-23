@@ -1,12 +1,17 @@
+<img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/wiki/cwp1.png" align="right" hspace="10" vspace="6" title="CWP Certification"/>
 If you want to learn how to perform professional wireless network assessments, the main author of `airgeddon` recommends the CWP (Certified WifiChallenge Professional) certification:
 
-Course in English 🎯
+***
+
+- Course in English 🎯
 
 https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp?ref=c02137
 
-Course in Spanish 🎯
+- Course in Spanish 🎯
 
 https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp-esp?ref=c02137
+
+***
 
 This certification is very competitively priced compared to other options and includes a lab where you can put the knowledge you acquire into practice. The content is highly up-to-date, and once you purchase the course, you’ll have lifetime access to it.
 
