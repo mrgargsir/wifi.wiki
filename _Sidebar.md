@@ -30,6 +30,9 @@
   - [Other Sources]
   - [FAQ & Troubleshooting]
 
+**Learning**
+  - [CWP Certification]
+
 **Project & Development**
   - [Plugins system]
     - [Plugins development]
@@ -40,9 +43,6 @@
   - [Changelog]
   - [Disclaimer & License]
   - [Contact]
-
-**Learning**
-  - [CWP Certification]
 
 **Acknowledgments & References**
   - [Hat Tip To]
