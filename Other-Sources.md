@@ -12,7 +12,7 @@ This page lists all the Linux distributions and repositories in which `airgeddon
 | ![Wifislax](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/wifislax_linux.png) | [Wifislax 4.12, 64-1.0 or later] |
 
 ***
-### Arch Linux [![](https://img.shields.io/aur/version/airgeddon-git.svg?style=flat-square&colorA=3F3F3F&colorB=1793D1)](https://aur.archlinux.org/packages/airgeddon)
+### Arch Linux [![](https://img.shields.io/aur/version/airgeddon.svg?style=flat-square&colorA=3F3F3F&colorB=1793D1)](https://aur.archlinux.org/packages/airgeddon)
 
 `~$ yaourt -S airgeddon` without root permissions.
 
