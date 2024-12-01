@@ -35,6 +35,8 @@
     - [Windows]
   - [Other Sources]
   - [FAQ & Troubleshooting]
+- **Learning**
+  - [CWP Certification]
 - **Project & Development**
   - [Plugins system]
     - [Plugins development]
@@ -84,12 +86,13 @@
 [Changelog]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Changelog
 [Disclaimer & License]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Disclaimer%20&%20License
 [Contact]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Contact
+[CWP Certification]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/CWP%20Certification
 [Hat Tip To]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Hat%20Tip%20To
 [Inspiration]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Inspiration
 <!-- Links To Images -->
 [Banner]: https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/airgeddon_banner.png "We will conquer the earth!!"
 <!-- Badges URLs -->
-[Master-Version-shield]: https://img.shields.io/badge/master%20version-11.31-blue.svg?style=flat-square&colorA=273133&colorB=0093ee "Master version"
+[Master-Version-shield]: https://img.shields.io/badge/master%20version-11.40-blue.svg?style=flat-square&colorA=273133&colorB=0093ee "Master version"
 [Dev-Version-shield]: https://img.shields.io/badge/dev%20version-11.40-blue.svg?style=flat-square&colorA=273133&colorB=0093ee "Dev version"
 [Bash4.2-shield]: https://img.shields.io/badge/bash-4.2%2B-blue.svg?style=flat-square&colorA=273133&colorB=00db00 "Bash 4.2 or later"
 [License-shield]: https://img.shields.io/badge/license-GPL%20v3%2B-blue.svg?style=flat-square&colorA=273133&colorB=bd0000 "GPL v3+"
