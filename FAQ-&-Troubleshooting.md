@@ -159,3 +159,15 @@ This is a common limitation of virtual machines (VMs) and is not specific to `ai
 To overcome this limitation, it is recommended to use a compatible external USB wifi adapter that supports monitor mode, packet injection and [VIF](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif). USB wifi adapters can be passed through directly to the VM, allowing `airgeddon` to interact with the wireless interface as needed. Be sure to configure USB passthrough in your virtualization software and check that your system recognizes the adapter correctly setting the appropriate USB speed in the VM configuration.
 
 Check the list of fully working VIF (Virtual Interface Functionality) capable chipsets/cards [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Cards-and-Chipsets).
+
+____
+
+#### Why my wireless adapter using Mediatek chipset is not deauthing correctly only during evil twin attacks?
+
+This issue affects wireless adapters using Mediatek chipsets such as the MT7921AUN, MT7921AU, and others. These chipsets are highly capable for VIF functionality and are featured in adapters like the Alfa AWUS036AXM and Alfa AWUS036AXML. However, despite being excellent hardware, there is an issue occurring in kernel versions 6.2 and later. This problem affects the proper functioning of deauthentication DoS attacks when the adapter is using the VIF feature (see what VIF is [here](https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif)). In normal conditions, the adapter can perform deauthentication successfully, but when running this functionality, commonly used in evil twin attacks, it fails doing the deauthentication.
+
+This issue has been documented in the kernel.org bug tracker and has been reported multiple times (one report example [here](https://bugzilla.kernel.org/show_bug.cgi?id=218763)). Kernel version 6.1 works correctly, and the problem only arises starting from version 6.2. Therefore, until this issue is resolved (hopefully soon), the solution is to use a 6.1 kernel if your adapter uses a Mediatek chipset.
+
+If you’re having trouble finding a kernel version 6.1, some have been uploaded to this repository for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the useful_kernels folder: https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages
+
+You can install the kernel from the downloaded .deb file using the command `dpkg -i <kernel_file.deb>`. After installation, you will need to reboot your system and select the newly installed kernel from your Linux boot menu (typically in the GRUB menu). This way, you’ll be able to enjoy the full potential of your Mediatek card while the issue is being fixed (hopefully soon).
