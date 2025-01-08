@@ -168,6 +168,6 @@ This issue affects wireless adapters using Mediatek chipsets such as the MT7921A
 
 This issue has been documented in the kernel.org bug tracker and has been reported multiple times (one report example [here](https://bugzilla.kernel.org/show_bug.cgi?id=218763)). Kernel version 6.1 works correctly, and the problem only arises starting from version 6.2. Therefore, until this issue is resolved (hopefully soon), the solution is to use a 6.1 kernel if your adapter uses a Mediatek chipset.
 
-If you’re having trouble finding a kernel version 6.1, some have been uploaded to this repository for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the useful_kernels folder: https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages
+If you’re having trouble finding a kernel version 6.1, some have been uploaded to this repository for Debian, Ubuntu, Kali, and Parrot Linux, supporting different architectures. You can find them in the `useful_kernels` folder: https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages
 
 You can install the kernel from the downloaded .deb file using the command `dpkg -i <kernel_file.deb>`. After installation, you will need to reboot your system and select the newly installed kernel from your Linux boot menu (typically in the GRUB menu). This way, you’ll be able to enjoy the full potential of your Mediatek card while the issue is being fixed (hopefully soon).
