@@ -32,6 +32,7 @@
 - Enterprise networks attacks - WPA/WPA2/WPA3
   - Fake AP using "smooth" and "noisy" modes capturing enterprise hashes and plaintext passwords
   - Custom certificates creation
+  - Assisted enterprise identities capturing
 - WEP attacks:
   - All-in-One attack (combining different techniques: Chop-Chop, Caffe Latte, ARP Replay, Hirte, Fragmentation, Fake association, etc.)
   - Besside-ng attack
