@@ -39,6 +39,7 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
 Some drivers repositories for these greylisted cards are (_use at your own risk, we still recommend to get a card from the whitelist instead_):
 
 * https://github.com/lwfinger/rtl8xxxu
+* https://github.com/cilynx/rtl88x2bu
 * https://github.com/aircrack-ng/rtl8188eus
 * https://github.com/kimocoder/realtek_rtwifi
 
