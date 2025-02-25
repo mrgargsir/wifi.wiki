@@ -1,4 +1,6 @@
-In `airgeddon<=8.10`, only `airmon` compatible wireless cards are supported. If your card is unable to change its mode by performing an `airmon` command out of `airgeddon`, it won't work. From `airgeddon>=8.11` any card can be used if the monitor mode is supported, but depending on the driver, some problems may occur.
+It's crucial to work with a Wi-Fi card that has a reliable chipset. Certain operations are limited because not all chipsets can perform the same functions, especially specialized tasks like packet injection, support for uncommon operational modes outside typical card usage, and VIF capability. Therefore, before purchasing a Wi-Fi card, we highly recommend reading this section, as we will suggest the best chipsets, based on our experience and that of many community members, capable of performing all necessary tasks for Wi-Fi hacking activities.
+
+In the whitelist, you'll find the most recommended options, including direct purchase links to simplify your search.
 
 _Rating legend_: --- Best --- :heart_eyes: :smile: :relaxed: :neutral_face: :disappointed: --- Worst ---
 
