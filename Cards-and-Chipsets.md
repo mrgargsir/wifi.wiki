@@ -1,4 +1,4 @@
-It's crucial to work with a Wi-Fi adapter that has a reliable chipset. Certain operations are limited because not all chipsets can perform the same functions, especially specialized tasks like packet injection, VIF capability and support for uncommon operational modes outside typical usage. Therefore, before purchasing a Wi-Fi adapter, we highly recommend reading this section, as we will suggest the best chipsets, based on the community members' experience, capable of performing all necessary tasks for Wi-Fi hacking/pentesting activities.
+It's crucial to work with a Wi-Fi adapter that has a reliable chipset. Certain operations are limited because not all chipsets can perform the same functions, especially specialized tasks like packet injection, [VIF] capability and support for uncommon operational modes outside typical usage. Therefore, before purchasing a Wi-Fi adapter, we highly recommend reading this section, as we will suggest the best chipsets, based on the community members' experience, capable of performing all necessary tasks for Wi-Fi hacking/pentesting activities.
 
 In the whitelist, you'll find the most recommended options, including direct purchase links to simplify your search.
 
@@ -24,7 +24,7 @@ Users' rating | Gen | Chipset | Card/s using it | Band/s | Interface | Link to B
 :neutral_face: | Wifi5 | Intel L716NA02 | Intel Wireless-AC 9560 card | 2.4Ghz / 5Ghz | PCIe | [Link](https://amzn.to/3iBPb62) |
 :neutral_face: | Wifi4 | Realtek RTL8723BE | Realtek RTL8723BE card | 2.4Ghz | PCIe | [Link](https://amzn.to/3JHgNof) | 
 
-Of course, there are more compatible and fully working chipsets, these are only some examples. Moreover, there are more cards and devices using the chipsets listed here as well. We list only some examples of cards to buy which are using fully working VIF (Multiple Virtual Interface) capable chipsets.
+Of course, there are more compatible and fully working chipsets, these are only some examples. Moreover, there are more cards and devices using the chipsets listed here as well. We list only some examples of cards to buy which are using fully working [VIF] (Virtual Interface Functionality) capable chipsets.
 
 ## Greylist
 
@@ -58,4 +58,6 @@ __Ordered alphabetically, chipsets with known problems or non-VIF capable chipse
  - Realtek RTL8812BU <- _present in Comfast CF-913AC (2.4Ghz / 5Ghz - USB)_
  - Realtek RTL8814AU <- _present in TP-LINK Archer T9UH / Alfa AWUS1900 (2.4Ghz / 5Ghz - USB)_
 
-These chipsets/cards are not VIF capable. Some of them are also causing problems when working with `airmon-ng`. As a consequence there are problems when working with `airgeddon` too. There are some reasons: hardware limitation (VIF capability), `airmon-ng` compatibility and available drivers. There are some existing closed issues discussing different problems while using them. We recommend to don't use these cards. Avoid blacklisted chipsets!
+These chipsets/cards are not [VIF] capable. Some of them are also causing problems when working with `airmon-ng`. As a consequence there are problems when working with `airgeddon` too. There are some reasons: hardware limitation (VIF capability), `airmon-ng` compatibility and available drivers. There are some existing closed issues discussing different problems while using them. We recommend to don't use these cards. Avoid blacklisted chipsets!
+
+[VIF]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/FAQ%20&%20Troubleshooting#what-is-vif
