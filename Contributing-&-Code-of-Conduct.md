@@ -61,13 +61,13 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
   </tr>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/banners/bitcoin_qr.png" title="Bitcoin"/>
+      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/bitcoin_qr.png" title="Bitcoin"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/banners/bitcoincash_qr.png" title="Bitcoin Cash"/>
+      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/bitcoincash_qr.png" title="Bitcoin Cash"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/banners/bat_qr.png" title="BAT"/>
+      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/bat_qr.png" title="BAT"/>
     </td>
   </tr>
   <tr>
@@ -83,13 +83,13 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
   </tr>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/banners/ethereum_qr.png" title="Ethereum"/>
+      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/ethereum_qr.png" title="Ethereum"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/banners/litecoin_qr.png" title="Litecoin"/>
+      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/litecoin_qr.png" title="Litecoin"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/banners/cardano_qr.png" title="Cardano"/>
+      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/cardano_qr.png" title="Cardano"/>
     </td>
   </tr>
 </table>
