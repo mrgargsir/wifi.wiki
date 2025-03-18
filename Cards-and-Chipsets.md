@@ -8,7 +8,7 @@ _Rating legend_: --- Best --- :heart_eyes: :smile: :relaxed: :neutral_face: :dis
 
 __Ordered by users' rating, some known compatible and fully working VIF capable chipsets/cards (Whitelist, recommended)__:
 
-Users' rating | Gen | Chipset | Adapter/s using it | Band/s | Interface | Links to Buy | Additional comments
+Users' rating | Gen | Chipset | Adapter/s using it | Band/s | Type | Links to Buy | Additional comments
 :-------------|:----|:--------|:----------------|:------:|:---------:|:-----------:|:-------------------
 :heart_eyes: | Wifi6e | Mediatek MT7921AUN | Alfa AWUS036AXML | 2.4Ghz / 5Ghz / 6Ghz | USB | [Amazon](https://amzn.to/3tAFmOz) | Includes Bluetooth chipset. Not working on Parrot OS <=5 (vm or native) |
 :heart_eyes: | Wifi6e | Mediatek MT7921AUN | Alfa AWUS036AXM | 2.4Ghz / 5Ghz / 6Ghz | USB | [Amazon](https://amzn.to/3MaWW27) | Includes Bluetooth chipset. Not working on Parrot OS <=5 (vm or native) |
