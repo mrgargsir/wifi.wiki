@@ -52,11 +52,11 @@ __Ordered alphabetically, chipsets with known problems or non-VIF capable chipse
  - Intel Centrino Advanced-N 6205 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_
  - MediaTek MT7601U <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
  - MediaTek MT7921 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_
- - Realtek RTL8188EU/S <- _present in TP-Link TL-WN722N v2/v3 / Alfa AWUS036NHV (2.4Ghz - USB)_
+ - Realtek RTL8188EU/S <- _present in Alfa AWUS036NHV / TP-Link TL-WN722N v2/v3 (2.4Ghz - USB)_
  - Realtek RTL8811AU <- _present in Alfa AWUS036ACS (2.4Ghz / 5Ghz - USB)_
- - Realtek RTL8812AU <- _present in Alfa AWUS036ACH (2.4Ghz / 5Ghz - USB)_
- - Realtek RTL8812BU <- _present in Comfast CF-913AC (2.4Ghz / 5Ghz - USB)_
- - Realtek RTL8814AU <- _present in TP-LINK Archer T9UH / Alfa AWUS1900 (2.4Ghz / 5Ghz - USB)_
+ - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_
+ - Realtek RTL8812BU <- _present in Alfa AWUS036ACU / Comfast CF-913AC (2.4Ghz / 5Ghz - USB)_
+ - Realtek RTL8814AU <- _present in Alfa AWUS1900 / TP-LINK Archer T9UH (2.4Ghz / 5Ghz - USB)_
 
 These chipsets/cards are not supporting [VIF] capability. Some of them are also causing problems when working with `airmon-ng`. As a consequence there are problems when working with `airgeddon` too. There are some reasons: hardware limitation ([VIF] capability), `airmon-ng` compatibility and available drivers. There are some existing closed issues discussing different problems while using them. We recommend to don't use these cards. Avoid blacklisted chipsets!
 
