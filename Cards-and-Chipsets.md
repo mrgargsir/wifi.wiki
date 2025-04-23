@@ -36,6 +36,8 @@ __Ordered alphabetically, VIF capable chipsets but they are giving some problems
  - Realtek RTL8187 <- _present in Alfa AWUS036H / Alfa AWUS036EW (2.4Ghz - USB)_
  - Realtek RTL8188FU/FV/FTV <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
  - Realtek RTL8188GU <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
+ - Realtek RTL8811AU <- _present in Alfa AWUS036ACS (2.4Ghz / 5Ghz - USB)_
+ - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_
  - Realtek RTL8821CE <- _present in Realtek RTL8821CE card (2.4Ghz / 5Ghz - PCIe)_
  - Realtek RTL8822CE <- _present in Realtek RTL8822CE card (2.4Ghz / 5Ghz - PCIe)_
 
@@ -55,8 +57,6 @@ __Ordered alphabetically, chipsets with known problems or non-VIF capable chipse
  - MediaTek MT7601U <- _present in some unbranded cheap chinese dongles (2.4Ghz - USB)_
  - MediaTek MT7921 <- _present integrated in many laptops (2.4Ghz / 5Ghz - PCIe)_
  - Realtek RTL8188EU/S <- _present in Alfa AWUS036NHV / TP-Link TL-WN722N v2/v3 (2.4Ghz - USB)_
- - Realtek RTL8811AU <- _present in Alfa AWUS036ACS (2.4Ghz / 5Ghz - USB)_
- - Realtek RTL8812AU <- _present in Alfa AWUS036ACH / Comfast CF-912AC (2.4Ghz / 5Ghz - USB)_
  - Realtek RTL8812BU <- _present in Alfa AWUS036ACU / Comfast CF-913AC (2.4Ghz / 5Ghz - USB)_
  - Realtek RTL8814AU <- _present in Alfa AWUS1900 / TP-LINK Archer T9UH (2.4Ghz / 5Ghz - USB)_
 
