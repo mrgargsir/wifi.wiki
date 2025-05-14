@@ -32,7 +32,7 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
       <b>BAT</b>: <em>0x1b844e8251Db6A938813466Cf033FAF70c7c94bB</em> <br/>
       <b>Ethereum</b>: <em>0xaEf16Ffbd03A742Ab6DAB8Bd60C6014726099583</em> <br/>
       <b>Litecoin</b>: <em>ltc1q3ncz8gxzvzuekupatpm29k6u3c26cf78tw3zjx</em> <br/>
-      <b>Cardano</b>: <em>addr1qy4sdmjhpsx3z3wh7ryptyt9c3xfcdxrxull33sh9senmcxfeqzunfuzdvas294dmd6d265aep7u87eg8ypwx4flq84q36l5pu</em>
+      <b>Pi</b>: <em>GBWAREEMQJ6VRPXOH2UTXUYSQSKQDJLNKHSDUCBUJVWC2CFIASAZ6I5T</em>
     </td>
   </tr>
 </table>
@@ -78,7 +78,7 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
       Litecoin QR code:
     </td>
     <td>
-      Cardano QR code:
+      Pi QR code:
     </td>
   </tr>
   <tr>
@@ -89,7 +89,7 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
       <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/litecoin_qr.png" title="Litecoin"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/cardano_qr.png" title="Cardano"/>
+      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/dev/imgs/banners/pi_qr.png" title="Pi"/>
     </td>
   </tr>
 </table>
