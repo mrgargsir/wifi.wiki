@@ -45,11 +45,21 @@ ____
  - _Staff comments_: Useful plugins to perform different actions (multiple interface on evil-twin attack, avoid use of airmon, etc)
 - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
+<img src="https://avatars.githubusercontent.com/u/101644710?s=48&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
+
+ - _Plugin name_: **Multiple plugins**
+ - _Description_: Different plugins for multiple purposes
+ - _Author/s_: [QianSong1]
+ - _Link_: [Multiple plugins](https://github.com/QianSong1/airgeddon-plugins)
+ - _Staff comments_: Useful plugins to perform different actions (custom captive portal, enable TLS/SSL in captive portal webserver, multiple interface on evil-twin attack, etc)
+- _Update status_: ❌ They have not been updated for the latest version. They may cause disruption in some functionalities. Therefore, their use is not recommended until the author updates the plugins.
+____
 
 [v1s1t0r]: https://github.com/v1s1t0r1sh3r3
 [OscarAkaElvis]: https://github.com/OscarAkaElvis
 [KeyofBlueS]: https://github.com/KeyofBlueS
 [xpz3]: https://github.com/xpz3
+[QianSong1]: https://github.com/QianSong1
 [Discord]: https://discord.gg/sQ9dgt9
 [IRC]: https://web.libera.chat/
 [@OscarAkaElvis]: https://twitter.com/OscarAkaElvis
