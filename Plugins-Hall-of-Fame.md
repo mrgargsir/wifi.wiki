@@ -45,7 +45,7 @@ ____
  - _Staff comments_: Useful plugins to perform different actions (multiple interface on evil-twin attack, avoid use of airmon, etc)
 - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
-<img src="https://avatars.githubusercontent.com/u/101644710?s=48&v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
+<img src="https://avatars.githubusercontent.com/u/101644710?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
 
  - _Plugin name_: **Multiple plugins**
  - _Description_: Different plugins for multiple purposes
