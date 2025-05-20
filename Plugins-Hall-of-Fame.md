@@ -42,7 +42,7 @@ ____
  - _Description_: Different plugins for multiple purposes
  - _Author/s_: [xpz3]
  - _Link_: [Multiple plugins](https://github.com/xpz3/airgeddonplugins)
- - _Staff comments_: Useful plugins to perform different actions (multiple interface on evil-twin attack, avoid use of airmon, etc)
+ - _Staff comments_: Useful plugins to perform different actions (multiple interface on evil-twin attack, avoid use of airmon, custom portals plugin, etc)
 - _Update status_: ✅ Fully updated to be used with the latest version from master branch
 ____
 <img src="https://avatars.githubusercontent.com/u/101644710?v=4" width="80" height="80" align="right" hspace="10" vspace="6"/>
