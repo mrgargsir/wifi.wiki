@@ -52,7 +52,7 @@ ____
  - _Author/s_: [QianSong1]
  - _Link_: [Multiple plugins](https://github.com/QianSong1/airgeddon-plugins)
  - _Staff comments_: Useful plugins to perform different actions (custom captive portal, enable TLS/SSL in captive portal webserver, multiple interface on evil-twin attack, etc)
-- _Update status_: ❌ They have not been updated for the latest version. They may cause disruption in some functionalities. Therefore, their use is not recommended until the author updates the plugins.
+- _Update status_: ❌ There are different branches for different airgeddon versions. Anyway, they have not been updated all for the latest version. Those plugins may cause disruption in some functionalities. Therefore, their use is not recommended until the author updates them all.
 ____
 
 [v1s1t0r]: https://github.com/v1s1t0r1sh3r3
