@@ -105,6 +105,8 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
 
  - Thanks to [hmmlaple](https://github.com/hmmlaple) (GitHub account disappeared) (Twitter X [@hmmlopl](https://twitter.com/hmmlopl)) and [codythebeast89](https://github.com/codythebeast89) for their one shot sponsorships
 
+ - Thanks to [Kaliscandinavia](https://github.com/kaliscandinavia) (Twitter X [@kaliscandinavia](https://x.com/kaliscandinavia)) for his monthly support during a whole year.
+
 To be here, you must collaborate [sponsoring the project](https://github.com/sponsors/v1s1t0r1sh3r3).
 
 ***
