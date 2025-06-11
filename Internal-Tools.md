@@ -28,4 +28,4 @@ It seems there are different versions of the `arping` command. There is a versio
   * Older versions
     * Colorization feature with `ccze` does not exist
 
-[Options]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Options
+[Options]: https://github.com/mrgargsir/wifi/wiki/Options
