@@ -9,7 +9,7 @@ STEP 8: GET INTO MANAGED MODE
 IT WILL AUTO DONE WITH SCRIPT. IF FAILS SOME THEN USE 
 BELOW COMMANDS 🥇 
 
-`sudo airmon-ng stop _**wlan0**`_   (it will disable monitor mode)
+`sudo airmon-ng stop wlan0`_   (it will disable monitor mode)
 
 `sudo systemctl restart NetworkManager.service` ( to restart the network) (if still not fixed then disconnect the adapter and put again)
 
