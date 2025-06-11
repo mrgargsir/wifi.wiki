@@ -1,4 +1,4 @@
-<img src="https://starchart.cc/v1s1t0r1sh3r3/airgeddon.svg" width="550" height="280" align="right" title="airgeddon stargazers"/>
+<img src="https://starchart.cc/mrgargsir/wifi.svg" width="550" height="280" align="right" title="airgeddon stargazers"/>
 
 You can contribute to airgeddon by
 
@@ -40,8 +40,8 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
 <br/>
 
 <div align="center">
-    <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7ELM486P7XKKG"><img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/paypal_donate.png" title="Paypal"/></a>
-    <a href="https://www.buymeacoffee.com/v1s1t0r"><img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/buymeacoffee.png" alt="Buy me a coffee" title="Buy me a coffee"/></a>
+    <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7ELM486P7XKKG"><img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/paypal_donate.png" title="Paypal"/></a>
+    <a href="https://www.buymeacoffee.com/v1s1t0r"><img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/buymeacoffee.png" alt="Buy me a coffee" title="Buy me a coffee"/></a>
 </div>
 
 <br/>
@@ -61,13 +61,13 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
   </tr>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/bitcoin_qr.png" title="Bitcoin"/>
+      <img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/bitcoin_qr.png" title="Bitcoin"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/bitcoincash_qr.png" title="Bitcoin Cash"/>
+      <img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/bitcoincash_qr.png" title="Bitcoin Cash"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/bat_qr.png" title="BAT"/>
+      <img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/bat_qr.png" title="BAT"/>
     </td>
   </tr>
   <tr>
@@ -83,13 +83,13 @@ Check the [Sponsorship page](https://github.com/sponsors/v1s1t0r1sh3r3) or direc
   </tr>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/ethereum_qr.png" title="Ethereum"/>
+      <img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/ethereum_qr.png" title="Ethereum"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/litecoin_qr.png" title="Litecoin"/>
+      <img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/litecoin_qr.png" title="Litecoin"/>
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/banners/pi_qr.png" title="Pi"/>
+      <img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/banners/pi_qr.png" title="Pi"/>
     </td>
   </tr>
 </table>
@@ -129,7 +129,7 @@ Top donors:
 
 If you want to be here, send me some data (mail, link, Twitter X account, etc) with your donation.
 
-[Contributing File]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/master/CONTRIBUTING.md
-[Code of Conduct]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/master/CODE_OF_CONDUCT.md
-[Plugins Development]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Plugins%20Development
+[Contributing File]: https://github.com/mrgargsir/wifi/blob/master/CONTRIBUTING.md
+[Code of Conduct]: https://github.com/mrgargsir/wifi/blob/master/CODE_OF_CONDUCT.md
+[Plugins Development]: https://github.com/mrgargsir/wifi/wiki/Plugins%20Development
 [merchandising-online-shop]: https://airgeddon.creator-spring.com/
