@@ -25,7 +25,7 @@ YOU EXPLICITLY NEED A MONITOR MODE CAPABLE WIFI CARD/ADAPTER
 `sudo apt install zenmap` (install )
 `sudo zenmap` (open)
 
-Target 192.168.1.1/24 ( to scan all ip)
+Target `192.168.1.1/24` ( to scan all ip)
 
 ## 3. MITM ATTACKING
 ### Using Man in the Middle (MitM) Attacks to intercept
@@ -50,6 +50,7 @@ lets check wireshark
 
 wireshark will show all data
 
+## 4. wireshark
 
 
 
