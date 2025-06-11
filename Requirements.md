@@ -11,10 +11,10 @@ Compatible with any Linux distribution that has the needed tools installed. The 
 
  - [Internal Tools]: These are internally checked. Not necessary to work, good to have.
 
-[Essential Tools]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Essential%20Tools
-[Optional Tools]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Optional%20Tools
-[Update Tools]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Update%20Tools
-[Internal Tools]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Internal%20Tools
-[BeEF Tips]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/BeEF%20Tips
-[Hashcat Tips]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Hashcat%20Tips
-[Bettercap Tips]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Bettercap%20Tips
+[Essential Tools]: https://github.com/mrgargsir/wifi/wiki/Essential%20Tools
+[Optional Tools]: https://github.com/mrgargsir/wifi/wiki/Optional%20Tools
+[Update Tools]: https://github.com/mrgargsir/wifi/wiki/Update%20Tools
+[Internal Tools]: https://github.com/mrgargsir/wifi/wiki/Internal%20Tools
+[BeEF Tips]: https://github.com/mrgargsir/wifi/wiki/BeEF%20Tips
+[Hashcat Tips]: https://github.com/mrgargsir/wifi/wiki/Hashcat%20Tips
+[Bettercap Tips]: https://github.com/mrgargsir/wifi/wiki/Bettercap%20Tips
