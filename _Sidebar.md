@@ -25,10 +25,7 @@
 - *III. Getting started*
   - [Installation & Usage]
   - [Options]
-  - [Docker]
-	 - [Linux]
-	 - [Mac OSX]
-	 - [Windows]
+ 
   - [Other Sources]
   - [FAQ & Troubleshooting]
 
@@ -79,10 +76,7 @@
 [Known incompatibilities]: https://github.com/mrgargsir/wifi/wiki/Known%20incompatibilities
 [Installation & Usage]: https://github.com/mrgargsir/wifi/wiki/Installation%20&%20Usage
 [Options]: https://github.com/mrgargsir/wifi/wiki/Options
-[Docker]: https://github.com/mrgargsir/wifi/wiki/Docker
-[Linux]: https://github.com/mrgargsir/wifi/wiki/Docker%20Linux
-[Mac OSX]: https://github.com/mrgargsir/wifi/wiki/Docker%20Mac%20OSX
-[Windows]: https://github.com/mrgargsir/wifi/wiki/Docker%20Windows
+
 [Other Sources]: https://github.com/mrgargsir/wifi/wiki/Other%20Sources
 [FAQ & Troubleshooting]: https://github.com/mrgargsir/wifi/wiki/FAQ%20&%20Troubleshooting
 [CWP Certification]: https://github.com/mrgargsir/wifi/wiki/CWP%20Certification
