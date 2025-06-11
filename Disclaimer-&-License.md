@@ -1,4 +1,4 @@
-[![License File][License File]](https://github.com/v1s1t0r1sh3r3/airgeddon/blob/master/License.md)
+[![License File][License File]](https://github.com/mrgargsir/wifi/blob/master/License.md)
 This software is licensed under **GPLv3+**.
 
 📃 : Direct link to the [License] file on the project.
@@ -14,4 +14,4 @@ This software is provided **"as is"**, without warranty of any kind, express or 
 **Use this software at your own risk**.
 
 [License File]: http://gplv3.fsf.org/gplv3-127x51.png
-[License]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/master/LICENSE
+[License]: https://github.com/mrgargsir/wifi/blob/master/LICENSE
