@@ -47,7 +47,7 @@
 
 - *VI. Acknowledgments & References*
   - [Hat Tip To]
-  - [Inspiration]
+
   - [Extra commands]
 
 ---
@@ -89,6 +89,6 @@
 [Disclaimer & License]: https://github.com/mrgargsir/wifi/wiki/Disclaimer%20&%20License
 [Contact]: https://github.com/mrgargsir/wifi/wiki/Contact
 [Hat Tip To]: https://github.com/mrgargsir/wifi/wiki/Hat%20Tip%20To
-[Inspiration]: https://github.com/mrgargsir/wifi/wiki/Inspiration
+
 [Extra commands]: https://github.com/mrgargsir/wifi/wiki/Extra%20commands
 
