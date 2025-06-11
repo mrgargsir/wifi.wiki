@@ -191,10 +191,10 @@ If you have problems during your plugin development, please consider to contact 
 
 **Don't open an issue for this! Remember that we are not going to teach you about how to be a developer!**
 
-[Missing Dependencies]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/dev/plugins/missing_dependencies.sh
-[Plugins System]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Plugins%20System
-[Plugin Creation Template]: https://github.com/v1s1t0r1sh3r3/airgeddon/blob/dev/plugins/plugin_template.sh
-[Options Section]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Options
-[Contact Section]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Contact
+[Missing Dependencies]: https://github.com/mrgargsir/wifi/blob/dev/plugins/missing_dependencies.sh
+[Plugins System]: https://github.com/mrgargsir/wifi/wiki/Plugins%20System
+[Plugin Creation Template]: https://github.com/mrgargsir/wifi/blob/dev/plugins/plugin_template.sh
+[Options Section]: https://github.com/mrgargsir/wifi/wiki/Options
+[Contact Section]: https://github.com/mrgargsir/wifi/wiki/Contact
 [Discord]: https://discord.gg/sQ9dgt9
 [IRC]: https://web.libera.chat/
