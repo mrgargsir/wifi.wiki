@@ -39,7 +39,7 @@
 	 - [Plugins Hall of Fame]
   - [Supported Languages]
   - [Contributing & Code of Conduct]
-  - [Merchandising Online Shop]
+  - [Check others Repo]
   - [Changelog]
   - [Disclaimer & License]
   - [Contact]
@@ -84,7 +84,7 @@
 [Plugins Hall of Fame]: https://github.com/mrgargsir/wifi/wiki/Plugins%20Hall%20of%20Fame
 [Supported Languages]: https://github.com/mrgargsir/wifi/wiki/Supported%20Languages
 [Contributing & Code of Conduct]: https://github.com/mrgargsir/wifi/wiki/Contributing-&-Code-of-Conduct
-[Merchandising Online Shop]: https://airgeddon.creator-spring.com/
+[Check others Repo]: https://github.com/mrgargsir
 [Changelog]: https://github.com/mrgargsir/wifi/wiki/Changelog
 [Disclaimer & License]: https://github.com/mrgargsir/wifi/wiki/Disclaimer%20&%20License
 [Contact]: https://github.com/mrgargsir/wifi/wiki/Contact
