@@ -1,0 +1,20 @@
+<img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/cwp1.png" align="right" hspace="10" vspace="6" title="CWP Certification"/>
+If you want to learn how to perform professional wireless network assessments, the main author of airgeddon recommends the CWP (Certified WifiChallenge Professional) certification:
+
+***
+
+- Course in English 🎯
+
+https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp?ref=c02137
+
+- Course in Spanish 🎯
+
+https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp-esp?ref=c02137
+
+***
+
+This certification is very competitively priced compared to other options and includes a lab where you can put the knowledge you acquire into practice. The content is highly up-to-date, and once you purchase the course, you’ll have lifetime access to it.
+
+The main author of airgeddon has taken and passed the exam. After experiencing its potential and quality first-hand, he decided to collaborate with the certification, contributing to its content by expanding and improving certain aspects.
+
+Throughout the 100% online certification course, students will be guided step by step on how to complete each lab exercise. Additionally, a dedicated channel ⁠`#cwp` has been created on the Discord server (https://discord.gg/sQ9dgt9) to discuss topics related to the certification or the lab work. However, exam-related discussions are strictly prohibited. That said, the exam should pose no difficulty for anyone who has successfully completed the course challenges.
