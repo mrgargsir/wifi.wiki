@@ -56,8 +56,7 @@
 - Multi-instance capability. Multiple `airgeddon` instances can be launched simultaneously, allowing them to operate independently in parallel launching different attacks at the same time
 
 <!-- Anchors -->
-[Requirements]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Requirements
-[Supported Languages]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Supported%20Languages
-[Docker]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Docker
-[Docker Hub]: https://hub.docker.com/r/v1s1t0r1sh3r3/airgeddon/
-[Plugins System]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Plugins%20System
+[Requirements]: https://github.com/mrgargsir/wifi/wiki/Requirements
+[Supported Languages]: https://github.com/mrgargsir/wifi/wiki/Supported%20Languages
+[Docker]: https://github.com/mrgargsir/wifi/wiki/Docker
+[Plugins System]: https://github.com/mrgargsir/wifi/wiki/Plugins%20System
