@@ -61,6 +61,6 @@ More info and technical details about how to develop a plugin at [Wiki Plugins D
 
 Best known plugins at [Wiki Plugins Hall of Fame Section].
 
-[Wiki Options Section]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Options
-[Wiki Plugins Development Section]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Plugins%20Development
-[Wiki Plugins Hall of Fame Section]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Plugins%20Hall%20of%20Fame
+[Wiki Options Section]: https://github.com/mrgargsir/wifi/wiki/Options
+[Wiki Plugins Development Section]: https://github.com/mrgargsir/wifi/wiki/Plugins%20Development
+[Wiki Plugins Hall of Fame Section]: https://github.com/mrgargsir/wifi/wiki/Plugins%20Hall%20of%20Fame
