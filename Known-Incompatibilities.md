@@ -5,7 +5,7 @@
 
 Anyway, you can try to run airgeddon on OSX/MacOS using Docker container (this died in alpha phase, researching abandoned due to the lack of help). Take a look at the [Docker] Wiki section.
 <p align="center">
-	<img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/apple_airgeddon_docker.png" title="Mac OSX airgeddon docker">
+	<img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/apple_airgeddon_docker.png" title="Mac OSX airgeddon docker">
 </p>
 
 - __Incompatible__ with native __OpenBSD__ and __FreeBSD__. They are Unix systems but they have some differences with Linux
@@ -14,4 +14,4 @@ Anyway, you can try to run airgeddon on OSX/MacOS using Docker container (this d
 
 - __Incompatible__ with any Linux distribution run under __Windows subsystem__ also called WSL __Windows Linux Subsystem__.
 
-[Docker]: https://github.com/v1s1t0r1sh3r3/airgeddon/wiki/Docker
+[Docker]: https://github.com/mrgargsir/wifi/wiki/Docker
