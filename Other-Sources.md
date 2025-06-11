@@ -2,14 +2,14 @@ This page lists all the Linux distributions and repositories in which `airgeddon
 
 | Source  | Link  |
 |:-------:|:-----:|
-| ![ArchStrike](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/archstrike.png) | [ArchStrike Repository] |
-| ![Arch AUR](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/arch_aur.png) | [Arch AUR Repository] |
-| ![BlackArch](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/blackarch_linux.png) | [BlackArch 2017.01.28 or later] |
-| ![Kali](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/kali_linux.png) | [Kali 2021.1 or later] |
-| ![Npm](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/npm.png) | [Node Package Manager] |
-| ![Parrot](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/parrot_linux.png) | [Parrot Security 3.7 or later] |
-| ![Pentoo](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/pentoo_linux.png) | [Pentoo Repository] |
-| ![Wifislax](https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/wifislax_linux.png) | [Wifislax 4.12, 64-1.0 or later] |
+| ![ArchStrike](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/archstrike.png) | [ArchStrike Repository] |
+| ![Arch AUR](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/arch_aur.png) | [Arch AUR Repository] |
+| ![BlackArch](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/blackarch_linux.png) | [BlackArch 2017.01.28 or later] |
+| ![Kali](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/kali_linux.png) | [Kali 2021.1 or later] |
+| ![Npm](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/npm.png) | [Node Package Manager] |
+| ![Parrot](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/parrot_linux.png) | [Parrot Security 3.7 or later] |
+| ![Pentoo](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/pentoo_linux.png) | [Pentoo Repository] |
+| ![Wifislax](https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/wifislax_linux.png) | [Wifislax 4.12, 64-1.0 or later] |
 
 ***
 ### Arch Linux [![](https://img.shields.io/aur/version/airgeddon.svg?style=flat-square&colorA=3F3F3F&colorB=1793D1)](https://aur.archlinux.org/packages/airgeddon)
