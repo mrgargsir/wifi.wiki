@@ -2,7 +2,7 @@
 
 ***
 
-<img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/alien_tux.png" align="left" hspace="10" vspace="6" title="airgeddon Linux"/>
+<img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/alien_tux.png" align="left" hspace="10" vspace="6" title="airgeddon Linux"/>
 
 **tux** and **v1s1t0r** used to play together since they were little, so they teamed up and created the tool called `airgeddon`.
 
