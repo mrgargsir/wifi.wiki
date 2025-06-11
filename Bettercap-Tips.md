@@ -3,7 +3,7 @@
 `bettercap` is used by `airgeddon` to perform a special Evil Twin attack. Until `airgeddon<=10.30`, the unique supported version was `bettercap 1.x`. After the release of `airgeddon>=10.31` now `bettercap 2.x` is supported since _2.28_ was released fixing the sslstrip problems. So you can choose to use the oldest `bettercap<=1.6.2` or the newest `bettercap>=2.28`.
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/master/imgs/wiki/bettercap_logo.png" title="Bettercap"/>
+	<img src="https://raw.githubusercontent.com/mrgargsir/wifi/master/imgs/wiki/bettercap_logo.png" title="Bettercap"/>
 </p>
 
 ##### Bettercap 2.x (>=2.28)
@@ -16,7 +16,7 @@ If you are going to use old `bettercap 1.x`, the recommended version is _1.6.2_.
 
 ###### Donwgrade instructions for Debian based Linux distributions
 
-There is an available **deb** package ready to be installed on a Debian based Linux distribution. Here is the link: https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages/blob/master/amd64/bettercap_1.6.2-0parrot1_all.deb
+There is an available **deb** package ready to be installed on a Debian based Linux distribution. Here is the link: https://github.com/mrgargsir/wifi_deb_packages/blob/master/amd64/bettercap_1.6.2-0parrot1_all.deb
 
 If you have chosen the legacy deb package, follow this instructions to install it:
 
@@ -30,10 +30,10 @@ If you have chosen the legacy deb package, follow this instructions to install i
 	<ul>
 		<li><code>~# apt install ruby-packetfu ruby-colorize ruby-net-dns ruby-em-proxy ruby-network-interface</code></li>
 	</ul>
-	<ul>If you have some troubles with the ruby dependencies, there are also available packages for them here: <a href="https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages">https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages</a></ul>
+	<ul>If you have some troubles with the ruby dependencies, there are also available packages for them here: <a href="https://github.com/mrgargsir/wifi_deb_packages">https://github.com/mrgargsir/wifi_deb_packages</a></ul>
 	<li>Download the legacy deb bettercap package</li>
 	<ul>
-		<li><code>~# wget https://github.com/v1s1t0r1sh3r3/airgeddon_deb_packages/raw/master/arm64/bettercap_1.6.2-0parrot1_all.deb</code></li>
+		<li><code>~# wget https://github.com/mrgargsir/wifi_deb_packages/raw/master/arm64/bettercap_1.6.2-0parrot1_all.deb</code></li>
 	</ul>
 	<li>Install the downloaded package</li>
 	<ul>
