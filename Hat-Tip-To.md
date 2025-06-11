@@ -1,5 +1,6 @@
 #### Project collaborators
 
+- [MRGARGSIR] for adding extra commands
 - [kcdtv] for French translations, beta testing, suggestions about new features and support received since the beginning
 - [USUARIONUEVO] for helping to improve the script, suggestions about new features and for the support received adding it to [Wifislax]
 - **El padrino** and [cLn] for Catalan translations
@@ -51,6 +52,7 @@
 - [r4ulcl] for his awesome [WifiChallenge Lab] and the `airgeddon` integration in [CWP] certification
 
 <!-- URLs -->
+[MRGARGSIR]: https://github.com/mrgargsir/
 [CWP]: https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp?ref=c02137
 [WifiChallenge Lab]: https://github.com/r4ulcl/WiFiChallengeLab-docker
 [Wifislax]: https://www.wifislax.com
