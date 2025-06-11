@@ -30,8 +30,7 @@
   - [FAQ & Troubleshooting]
 
 
-- *IV. Learning*
-  - [CWP Certification]
+
 
 
 - *V. Project & Development*
@@ -79,7 +78,7 @@
 
 [Other Sources]: https://github.com/mrgargsir/wifi/wiki/Other%20Sources
 [FAQ & Troubleshooting]: https://github.com/mrgargsir/wifi/wiki/FAQ%20&%20Troubleshooting
-[CWP Certification]: https://github.com/mrgargsir/wifi/wiki/CWP%20Certification
+
 [Plugins system]: https://github.com/mrgargsir/wifi/wiki/Plugins%20System
 [Plugins development]: https://github.com/mrgargsir/wifi/wiki/Plugins%20Development
 [Plugins Hall of Fame]: https://github.com/mrgargsir/wifi/wiki/Plugins%20Hall%20of%20Fame
